@@ -11,8 +11,8 @@ Yksi viesti, yksi kuva, ja kymmenen minuutin päästä tuntematon vaatii rahaa. 
 - Pelastakaa Lapset pitää ilmiötä yhtenä kolmesta nopeimmin kasvavasta. [Nettivihje](https://www.pelastakaalapset.fi/ajankohtaista/lapsiin-kohdistuvassa-seksuaalivakivallassa-kolme-kasvavaa-ilmiota/)
 - Häpeä pitää suurimman osan tapauksista piilossa. Kotimaista tv-sarjaa aiheesta ei löytynyt (haku ei ollut kattava).
 
-## Vetäjät (auki)
-**Alha (Alharith Obaid)** kysyy, ja **pari todentaa**. Alha tuo nuorten luottamuksen ja tavan mennä vieraaseen maailmaan tuomitsematta. Parin tehtävä on todentaa aineisto, ja vaihtoehtoja ovat Juulia Raivio, digitutkija tai entinen poliisi. *Tarkistettava: Alhan Yle-sidokset.*
+## Vetäjät
+**Alha (Alharith Obaid)** kysyy, ja **Sami Sallinen** todentaa. Alha tuo nuorten luottamuksen ja tavan mennä vieraaseen maailmaan tuomitsematta. Entinen peitepoliisi Sallinen tietää, miten tutkinta etenee ja mitä vihjeestä voi todentaa. Hän vie ketjun tekijöihin asti ja vastaa houkutinkokeesta. Parina nuori tekijä ja entinen poliisi tuovat ruutuun sukupolvien välisen jännitteen. *Tarkistettava: Alhan Yle-sidokset, Sallisen rooli paketissa 1 ja hänen näyttönsä itsenäisenä vetäjänä.*
 
 ## Jakson rakenne
 1. **Suomi.** Nimetön suomalainen poika tai hänen läheisensä kertoo tapahtumista. Keskustelu rakennetaan uudelleen puhelimen ruudulle tosiajassa.
@@ -41,4 +41,4 @@ Lasten suojelu verkossa (esim. Nettivihje), rikosuhrityö (RIKU) ja poliisi asia
 Alaikäisistä ei näytetä kuvia eikä tunnistettavia tietoja. Itsetuhoisuutta käsitellään vastuullisesti. Tukipalvelu on mukana jokaisessa jaksossa.
 
 ## Auki
-Poliisin tilastot, suomalaisten kertojien löytyminen, ulkomaisten tapausten oikeudet ja yksinoikeudet, Alhan sopimustilanne, jaksomäärä ja jakson pituus.
+Poliisin tilastot, suomalaisten kertojien löytyminen, ulkomaisten tapausten oikeudet ja yksinoikeudet, Alhan ja Sallisen sopimustilanne ja saatavuus, jaksomäärä ja jakson pituus.
